@@ -37,7 +37,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .top__nav a { text-decoration: none; }
 .top__nav a:hover { color: var(--red); }
 .top .btn { margin-left: auto; }
-@media (min-width: 860px) {
+.top__nav a, .top .btn { white-space: nowrap; }
+@media (min-width: 1040px) {
   .top__nav { display: flex; }
   .top .btn { margin-left: 0; }
 }
