@@ -87,19 +87,30 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 .hero__grid { display: grid; gap: 22px; }
-.stickers { display: none; }
-@media (min-width: 900px) {
-  .hero__grid { grid-template-columns: minmax(0, min(52%, 74vh)) minmax(0, 1fr); gap: clamp(40px, 6vw, 84px); align-items: center; }
-  .stickers { display: flex; flex-direction: column; align-items: flex-start; gap: 26px; }
-}
+/* Silhueta pol zdravnik, pol podjetnik: na telefonu ob njej stojita nalepki */
+.hero__art { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 6vw, 48px); }
+.hero__sil { height: clamp(210px, 62vw, 340px); width: auto; flex: none; }
+.stickers { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .sticker {
   display: inline-block; background: var(--white); color: var(--black);
   font-family: var(--display); text-transform: uppercase; white-space: nowrap;
-  font-size: clamp(1.7rem, 3.2vw, 2.9rem); line-height: 1.1; padding: .16em .4em .1em;
+  font-size: clamp(1.35rem, 6.4vw, 2.4rem); line-height: 1.1; padding: .16em .4em .1em;
   box-shadow: var(--card-sh);
 }
+.sticker span { display: block; }
 .sticker--a { transform: rotate(-3deg); }
 .sticker--b { transform: rotate(2deg); margin-left: 8%; background: var(--black); color: var(--white); box-shadow: 6px 6px 0 var(--white); }
+/* Na širokem zaslonu stoji silhueta desno od naslova, nalepki sta čez njene noge */
+@media (min-width: 900px) {
+  .hero__grid { grid-template-columns: minmax(0, min(52%, 74vh)) minmax(0, 1fr); gap: clamp(40px, 6vw, 84px); align-items: center; }
+  .hero__art { position: relative; }
+  .hero__sil { height: clamp(360px, 64vh, 520px); }
+  .stickers { position: absolute; left: 0; right: 0; bottom: 4%; align-items: center; gap: 16px; }
+  .sticker { font-size: clamp(1.6rem, 2.7vw, 2.4rem); }
+  .sticker span { display: inline; }
+  .sticker--a { translate: -8% 0; }
+  .sticker--b { translate: 8% 0; margin-left: 0; }
+}
 
 .hero__cta { display: grid; gap: 6px; }
 .hero__cta .lead { max-width: 30em; }

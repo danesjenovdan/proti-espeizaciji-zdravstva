@@ -1,2 +1,5 @@
 .claude/
 posnetki/
+.env
+.env.*
+video/
