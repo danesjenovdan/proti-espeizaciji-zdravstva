@@ -38,22 +38,34 @@
     var dolgi = DNEVI[rok.getDay()] + ", " + rok.getDate() + ". " + MESECI[rok.getMonth()];
     $$("[data-rok='kratki']").forEach(function (el) { el.textContent = kratki; });
     $$("[data-rok='dolgi']").forEach(function (el) { el.textContent = dolgi; });
-
-    var danes = new Date();
-    var dni = Math.round((Date.UTC(rok.getFullYear(), rok.getMonth(), rok.getDate()) -
-      Date.UTC(danes.getFullYear(), danes.getMonth(), danes.getDate())) / 864e5);
-    var txt;
-    if (dni < 0) txt = "Zbiranje je končano";
-    else if (dni === 0) txt = "Zadnji dan!";
-    else if (dni === 1) txt = "Še 1 dan";
-    else if (dni === 2) txt = "Še 2 dneva";
-    else txt = "Še " + dni + " dni";
-    $$("[data-dni]").forEach(function (el) { el.textContent = txt; });
-  } else {
-    $$("[data-dni]").forEach(function (el) { el.parentNode.hidden = true; });
   }
 
   if (K.rokUra) $$("[data-ura]").forEach(function (el) { el.textContent = K.rokUra; });
+
+  /* ---------- Odštevalnik do roka ---------- */
+  var odst = $("#odstevalnik");
+  if (rok && odst) {
+    /* Ura roka velja po slovenskem zimskem času (UTC+1), ne glede na to, kje je obiskovalec. */
+    var konec = Date.parse(K.rok + "T" + ("0" + (parseInt(K.rokUra, 10) || 0)).slice(-2) + ":00:00+01:00");
+    /* slovenske oblike: 1 dan, 2 dneva, 3 dni, 5 dni */
+    var oblika = function (n, f) { var r = n % 100; return r === 1 ? f[0] : r === 2 ? f[1] : r === 3 || r === 4 ? f[2] : f[3]; };
+    var kos = function (n, f) { return '<span class="countdown__part"><b>' + n + "</b> " + oblika(n, f) + "</span>"; };
+    var odstej = function () {
+      var ostalo = konec - Date.now();
+      if (ostalo <= 0) {
+        odst.textContent = "Zbiranje je končano";
+        $("#odstevalnik-cilj").hidden = true;
+        return;
+      }
+      var min = Math.ceil(ostalo / 60000);
+      var d = Math.floor(min / 1440), h = Math.floor(min % 1440 / 60), m = min % 60;
+      var ure = kos(h, ["ura", "uri", "ure", "ur"]);
+      var minute = kos(m, ["minuta", "minuti", "minute", "minut"]);
+      odst.innerHTML = "Še " + (d ? kos(d, ["dan", "dneva", "dni", "dni"]) + ", " : "") + ure + " in " + minute + ".";
+    };
+    odstej();
+    setInterval(odstej, 5000);
+  }
 
   var fmt = function (n) { return String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, "."); };
   if (typeof K.ciljPodpisov === "number") {
