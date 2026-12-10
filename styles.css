@@ -307,3 +307,16 @@ a.slogan:hover .red, a.slogan:focus-visible .red { text-decoration: underline; t
 .money__results .money__diff { border-top: 0; padding-top: 0; margin: 0; }
 .money__diff--red b { color: var(--red); }
 .money__data p + p { margin-top: 8px; }
+
+/* Preglednica zbirnih mest: naslov in čas v svojih stolpcih */
+.table td.kdaj { white-space: nowrap; }
+/* Zemljevid zgoraj, preglednica pod njim čez celo širino: naslovi ostanejo v eni vrstici */
+@media (min-width: 1100px) {
+  .zm { grid-template-columns: 1fr; gap: 32px; }
+  .zm__map { position: relative; top: auto; }
+  #zemljevid { height: clamp(320px, 52vh, 460px); }
+}
+@media (min-width: 700px) {
+  .table td.naslov { white-space: nowrap; }
+  .table td:last-child { text-align: right; }
+}

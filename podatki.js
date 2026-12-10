@@ -42,5 +42,29 @@ window.KAMPANJA = {
   //   opomba: ""
   // },
   zbirnaMesta: [
+    {
+      kraj: "Ljubljana",
+      lokacija: "Pritličje",
+      naslov: "Mestni trg 2, 1000 Ljubljana",
+      kdaj: "",
+      lat: 46.04972,
+      lng: 14.50682
+    },
+    {
+      kraj: "Ljubljana",
+      lokacija: "Slovenska filantropija",
+      naslov: "Cesta Dolomitskega odreda 11, 1000 Ljubljana",
+      kdaj: "pon–pet 8.00–18.00",
+      lat: 46.04031,
+      lng: 14.46556
+    },
+    {
+      kraj: "Maribor",
+      lokacija: "Slovenska filantropija",
+      naslov: "Kacova ulica 1, 2000 Maribor",
+      kdaj: "pon–pet 10.00–18.00",
+      lat: 46.55752,
+      lng: 15.65405
+    }
   ]
 };

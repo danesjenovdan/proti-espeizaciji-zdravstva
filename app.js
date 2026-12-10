@@ -174,15 +174,18 @@
     if (map) { map.invalidateSize(); map.fitBounds(SLO); }
   } else {
     $("#zm-seznam").hidden = false;
+    /* Stolpec "Kdaj" se pokaže samo, če ima vsaj eno mesto vpisan čas. */
+    var imaKdaj = mesta.some(function (m) { return !!m.kdaj; });
+    if (!imaKdaj) $("#zm-kdaj-glava").hidden = true;
     mesta.forEach(function (m, i) {
       var tr = el("tr");
       tr.appendChild(el("td", null, m.kraj || ""));
       var td2 = el("td");
       td2.appendChild(el("strong", null, m.lokacija || ""));
-      if (m.naslov) td2.appendChild(el("span", "addr", m.naslov));
       if (m.opomba) td2.appendChild(el("span", "addr", m.opomba));
       tr.appendChild(td2);
-      tr.appendChild(el("td", null, m.kdaj || ""));
+      tr.appendChild(el("td", "naslov", m.naslov || ""));
+      if (imaKdaj) tr.appendChild(el("td", "kdaj", m.kdaj || ""));
       var td4 = el("td");
       if (map && imaKoord(m)) {
         var b = el("button", "mapbtn", "Na zemljevidu");
@@ -190,9 +193,7 @@
         b.addEventListener("click", function () {
           map.flyTo([m.lat, m.lng], 14, { duration: 0.6 });
           markers[i].openPopup();
-          if (window.matchMedia("(max-width: 1099px)").matches) {
-            $("#zemljevid").scrollIntoView({ behavior: "smooth", block: "center" });
-          }
+          $("#zemljevid").scrollIntoView({ behavior: "smooth", block: "center" });
         });
         td4.appendChild(b);
       }
