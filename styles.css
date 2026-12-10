@@ -92,39 +92,42 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 
 .hero__grid { display: grid; gap: 22px; }
-/* Silhueta pol zdravnik, pol podjetnik: na telefonu ob njej stojita nalepki */
+/* Silhueta pol zdravnik, pol podjetnik: na telefonu ob njej stoji nalepka */
 .hero__art { display: flex; align-items: center; justify-content: center; gap: clamp(18px, 6vw, 48px); }
 .hero__sil { height: clamp(210px, 62vw, 340px); width: auto; flex: none; }
-.stickers { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.stickers { display: flex; justify-content: center; }
+/* Nalepka je kot silhueta pol bela, pol črna */
 .sticker {
-  display: inline-block; background: var(--white); color: var(--black);
-  font-family: var(--display); text-transform: uppercase; white-space: nowrap;
-  font-size: clamp(1.35rem, 6.4vw, 2.4rem); line-height: 1.1; padding: .16em .4em .1em;
-  box-shadow: var(--card-sh);
+  display: inline-flex; flex-direction: column; text-align: center; white-space: nowrap;
+  font-family: var(--display); text-transform: uppercase;
+  font-size: clamp(1.35rem, 6.4vw, 2.4rem); line-height: 1.1;
+  transform: rotate(-3deg); box-shadow: 7px 7px 0 rgba(80, 0, 5, .45);
 }
-.sticker span { display: block; }
-.sticker--a { transform: rotate(-3deg); }
-.sticker--b { transform: rotate(2deg); margin-left: 8%; background: var(--black); color: var(--white); box-shadow: 6px 6px 0 var(--white); }
-/* Na širokem zaslonu stoji silhueta desno od naslova, nalepki sta čez njene noge */
+.sticker span { display: block; padding: .2em .5em .14em; background: var(--white); color: var(--black); }
+.sticker span + span { background: var(--black); color: var(--white); }
+/* Na širokem zaslonu stoji silhueta desno od naslova, nalepka je čez njene noge */
 @media (min-width: 900px) {
   .hero__grid { grid-template-columns: minmax(0, min(52%, 74vh)) minmax(0, 1fr); gap: clamp(40px, 6vw, 84px); align-items: center; }
   .hero__art { position: relative; }
   .hero__sil { height: clamp(360px, 64vh, 520px); }
-  .stickers { position: absolute; left: 0; right: 0; bottom: 4%; align-items: center; gap: 16px; }
+  .stickers { position: absolute; left: 0; right: 0; bottom: 4%; }
   .sticker { font-size: clamp(1.6rem, 2.7vw, 2.4rem); }
-  .sticker span { display: inline; }
-  .sticker--a { translate: -8% 0; }
-  .sticker--b { translate: 8% 0; margin-left: 0; }
 }
 
 .hero__cta { display: grid; gap: 6px; }
 .hero__cta .lead { max-width: 30em; }
 @media (min-width: 900px) {
   .hero__cta { grid-template-columns: minmax(0, 1fr) auto; gap: clamp(40px, 6vw, 84px); align-items: center; }
-  .hero__cta .lead { margin-bottom: 0; }
+  .hero__text .lead:last-child { margin-bottom: 0; }
 }
 .lead { font-size: clamp(1.1rem, 2.4vw, 1.35rem); line-height: 1.4; margin-bottom: .9em; }
 .hero__cta .btn { justify-self: start; }
+/* Na manjših zaslonih sta uvodno besedilo in gumb na sredini */
+@media (max-width: 899px) {
+  .hero__cta { justify-items: center; text-align: center; }
+  .hero__cta .lead { margin-inline: auto; }
+  .hero__cta .btn { justify-self: center; }
+}
 
 /* Odštevalnik do roka */
 .countdown { text-align: center; border-bottom: 3px solid #3A3636; padding-bottom: clamp(18px, 3vw, 30px); margin-bottom: clamp(18px, 3vw, 30px); }
@@ -144,20 +147,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .kicker--red { background: var(--red); }
 .intro { font-size: clamp(1.1rem, 2.3vw, 1.3rem); line-height: 1.45; max-width: 44em; margin-bottom: 1.6em; }
 .intro--light strong { color: var(--white); text-decoration: underline var(--red); text-decoration-thickness: .16em; text-underline-offset: .18em; }
-
-/* Časovnica */
-.timeline { display: grid; gap: 14px; }
-.timeline li { display: grid; grid-template-columns: 5.2rem 1fr; gap: 16px; align-items: start; align-content: start; border-top: 3px solid var(--black); padding-top: 14px; }
-.timeline p { margin: 0; }
-.date { font-family: var(--display); font-size: 1.9rem; line-height: 1; }
-.timeline .is-now { border-color: var(--red); }
-.timeline .is-now .date { color: var(--red); }
-.timeline .is-now p { font-weight: 700; }
-@media (min-width: 860px) {
-  .timeline { grid-template-columns: repeat(4, 1fr); gap: 28px; }
-  .timeline li { grid-template-columns: 1fr; gap: 10px; }
-  .date { font-size: 2.6rem; }
-}
 
 /* Slogani */
 .slogan { padding-block: clamp(14px, 3vw, 30px); }
@@ -232,20 +221,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .table td:last-child { padding-top: 8px; }
 }
 
-/* Zaključni poziv */
-.final { padding-block: clamp(36px, 7vw, 72px); }
-.final__in { display: grid; gap: 24px; justify-items: start; }
-.final__txt { font-family: var(--display); text-transform: uppercase; font-size: clamp(2.4rem, 8.6vw, 5rem); line-height: 1.05; margin: 0; text-shadow: var(--sh) var(--sh) 0 var(--black); }
-@media (min-width: 900px) { .final__in { grid-template-columns: 1fr auto; align-items: center; } }
-
 /* Noga */
 .foot { background: var(--white); border-top: 3px solid var(--black); padding-block: 36px 44px; }
-.foot__in { display: grid; gap: 28px; }
-@media (min-width: 860px) { .foot__in { grid-template-columns: 1fr 1fr; align-items: start; } }
+.foot__in { display: grid; justify-items: center; text-align: center; }
 .foot__label { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; margin-bottom: 10px; }
 .foot__contact { margin: 14px 0 0; font-size: .95rem; }
-.foot__src summary { cursor: pointer; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .8rem; }
-.foot__src ul { margin-top: 10px; display: grid; gap: 6px; font-size: .9rem; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -283,7 +263,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .stats .is-red b { color: var(--red); }
 .src { font-size: .85rem; color: var(--mute); max-width: 46em; }
 
-.final__sub { margin: 10px 0 0; font-size: clamp(1.1rem, 2.6vw, 1.4rem); font-weight: 700; }
 
 /* Brez zbirnih mest: zemljevid čez celo širino */
 .zm.zm--prazno { grid-template-columns: 1fr; }
@@ -313,6 +292,57 @@ a.slogan:hover .red, a.slogan:focus-visible .red { text-decoration: underline; t
 .money__results .money__diff { border-top: 0; padding-top: 0; margin: 0; }
 .money__diff--red b { color: var(--red); }
 .money__data p + p { margin-top: 8px; }
+
+/* ---------- Načrt privatizacije: verižna reakcija, enako visoki koraki ---------- */
+.plan__h .red { display: block; }
+.plan { display: grid; grid-auto-rows: 1fr; gap: 40px; margin-top: 18px; }
+.plan__step {
+  position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px 18px; align-items: center; align-content: center;
+  background: var(--white); color: var(--black); box-shadow: 6px 6px 0 var(--red); padding: 18px 20px 20px;
+}
+.plan__step + .plan__step::before { /* puščica iz prejšnjega koraka */
+  content: ""; position: absolute; left: 24px; top: -29px; width: 30px; height: 22px;
+  background: var(--red); clip-path: polygon(30% 0, 70% 0, 70% 45%, 100% 45%, 50% 100%, 0 45%, 30% 45%);
+}
+.plan__n { font-family: var(--display); font-size: 4rem; line-height: 1; color: var(--red); min-width: .6em; }
+.plan__step h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.12; text-wrap: balance; }
+.plan__vis { grid-column: 1 / -1; }
+.plan__fig { margin: 0; font-weight: 700; line-height: 1.3; }
+.plan__fig b { display: block; font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(2.6rem, 7vw, 3.4rem); line-height: 1.08; color: var(--red); white-space: nowrap; }
+.plan__pull { width: 100%; max-width: 260px; height: auto; }
+.plan__pull .line, .plan__pull .arrow { fill: none; stroke: var(--black); stroke-width: 4; }
+.plan__pull .arrow { stroke: var(--red); stroke-width: 6; }
+.plan__pull .doc { fill: var(--black); }
+.plan__offer { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; align-items: center; max-width: 320px; }
+.plan__offer-name { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+.plan__offer-bar { display: block; font-family: var(--display); font-size: 1.3rem; line-height: 1; padding: 7px 10px 6px; color: var(--white); text-align: right; white-space: nowrap; }
+.plan__offer-bar--public { background: var(--black); width: 34%; }
+.plan__offer-bar--private { background: var(--red); width: 100%; }
+.plan__step--end { background: var(--red); color: var(--white); box-shadow: 6px 6px 0 var(--white); }
+.plan__step--end .plan__n { color: var(--white); }
+.plan__step--end h3 { line-height: 1.16; }
+.plan__crack { width: 96px; height: auto; fill: none; stroke: var(--white); stroke-width: 4.5; stroke-linejoin: miter; }
+@media (min-width: 860px) {
+  .plan__step { grid-template-columns: 3.2rem minmax(0, 1fr) 280px; gap: 24px; padding: 20px 28px; min-height: 132px; }
+  .plan__vis { grid-column: auto; }
+  .plan__crack { margin-inline: auto; }
+}
+@media (min-width: 860px) and (max-width: 1099px) {
+  .plan__step { grid-template-columns: 3rem minmax(0, 1fr) 230px; gap: 20px; padding: 18px 22px; }
+}
+
+
+/* ---------- Minister: slogan in izrez, fotografija se drži levega in spodnjega roba ---------- */
+.minister { display: grid; overflow: hidden; }
+.minister__text { padding: clamp(40px, 7vw, 72px) var(--edge) 28px; display: grid; gap: 28px; justify-items: start; align-content: center; }
+.minister__h { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: clamp(2.7rem, 11.5vw, 4.6rem); line-height: 1.16; text-shadow: 4px 4px 0 var(--black); text-wrap: balance; }
+.minister__img { display: block; width: 100%; max-width: 760px; height: auto; align-self: end; }
+@media (min-width: 900px) {
+  .minister { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(16px, 2.5vw, 44px); }
+  .minister__img { grid-area: 1 / 1; max-width: 900px; justify-self: start; margin-top: 48px; }
+  .minister__text { grid-area: 1 / 2; max-width: 640px; padding-block: 56px; }
+  .minister__h { font-size: clamp(3rem, 5.4vw, 5rem); }
+}
 
 /* Preglednica zbirnih mest: naslov in čas v svojih stolpcih */
 .table td.kdaj { white-space: nowrap; }
