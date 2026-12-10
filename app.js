@@ -74,6 +74,7 @@
     gumb.textContent = "Prenesi podpisno listo (PDF)";
     gumb.target = "_blank";
     gumb.rel = "noopener";
+    $$("[data-obrazec]").forEach(function (a) { a.href = K.obrazecUrl; });
   } else {
     gumb.addEventListener("click", function (e) { e.preventDefault(); });
   }
