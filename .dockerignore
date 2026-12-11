@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.nojekyll
+.claude
+.env
+.env.*
+kustomize
+Dockerfile
+Dockerfile.claude
+docker-compose.claude.yaml
+.dockerignore
+design.md
