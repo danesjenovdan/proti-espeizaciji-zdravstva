@@ -3,3 +3,5 @@ posnetki/
 .env
 .env.*
 video/
+Dockerfile.claude
+docker-compose.claude.yaml

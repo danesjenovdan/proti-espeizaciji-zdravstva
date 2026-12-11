@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: zdravstvo
+  labels:
+    app: zdravstvo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: zdravstvo
+  template:
+    metadata:
+      labels:
+        app: zdravstvo
+    spec:
+      containers:
+        - name: zdravstvo
+          image: zdravstvo
+          ports:
+            - containerPort: 80
+          resources:
+            requests:
+              memory: 25Mi
+              cpu: 25m
+            limits:
+              memory: 25Mi
+              cpu: 25m
