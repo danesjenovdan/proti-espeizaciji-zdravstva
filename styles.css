@@ -346,3 +346,20 @@ a.slogan:hover .red, a.slogan:focus-visible .red { text-decoration: underline; t
   .table td.naslov { white-space: nowrap; }
   .table td:last-child { text-align: right; }
 }
+
+/* ---------- Plakati za prenos ---------- */
+.posters { list-style: none; display: grid; gap: clamp(36px, 5vw, 48px) clamp(24px, 3vw, 40px); grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 8px; }
+.poster { display: flex; flex-direction: column; }
+.poster__img { width: 100%; height: auto; border: 3px solid var(--black); box-shadow: 8px 8px 0 var(--black); background: var(--white); }
+.poster__h { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.6rem; line-height: 1.1; margin: 22px 0 14px; }
+.poster__dl { display: grid; gap: 12px; margin-top: 4px; }
+.poster__dl[hidden] { display: none; }
+.btn--dl { display: flex; justify-content: space-between; align-items: baseline; gap: .6em; width: 100%; font-size: 1.1rem; padding: .55em .8em .5em; box-shadow: 4px 4px 0 var(--black); text-align: left; }
+.btn--dl small { font-family: var(--text); font-weight: 700; font-size: .7em; text-transform: none; opacity: .85; letter-spacing: 0; white-space: nowrap; }
+.poster__open { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; text-align: inherit; }
+.poster__open .poster__img { transition: transform .12s, box-shadow .12s; }
+.poster__open:hover .poster__img, .poster__open:focus-visible .poster__img { transform: translate(-3px, -3px); box-shadow: 11px 11px 0 var(--black); }
+.poster__open[aria-expanded="true"] .poster__img { box-shadow: 8px 8px 0 var(--red); }
+.poster__cue { position: absolute; right: 14px; bottom: 14px; font-family: var(--display); text-transform: uppercase; font-size: 1.05rem; line-height: 1; letter-spacing: .02em; color: var(--white); background: var(--black); padding: .45em .65em .4em; }
+.poster__cue::after { content: " \25BE"; }
+.poster__open[aria-expanded="true"] .poster__cue::after { content: " \25B4"; }

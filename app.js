@@ -229,4 +229,15 @@
       $("#zm-ni-zadetkov").hidden = n > 0;
     });
   }
+  /* ---------- Plakati: gumbi za prenos se pokažejo ob kliku na plakat ---------- */
+  $$(".poster__open").forEach(function (btn) {
+    var dl = document.getElementById(btn.getAttribute("aria-controls"));
+    if (!dl) return;
+    dl.hidden = true;
+    btn.addEventListener("click", function () {
+      var odpri = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", odpri ? "true" : "false");
+      dl.hidden = !odpri;
+    });
+  });
 })();
