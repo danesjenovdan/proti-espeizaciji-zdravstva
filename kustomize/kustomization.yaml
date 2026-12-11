@@ -8,4 +8,4 @@ resources:
 images:
   - name: zdravstvo
     newName: rg.fr-par.scw.cloud/djnd/zdravstvo
-    newTag: 'a61f8fd56315879c47cd0408250e385835cccba2'
+    newTag: '9339550cd4463125764844b86a3d58099734da4b'
