@@ -1,8 +1,388 @@
 <!DOCTYPE html>
 <html lang="sl">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ustavimo privatizacijo javnega zdravstva</title>
+<meta name="description" content="Zdravnik ni podjetnik! Zdravstvo ni posel! Oddaj podpis za referendum o zakonu, po katerem lahko javna bolnišnica lastnega zdravnika najame kot podjetnika.">
+<meta property="og:title" content="Ustavimo privatizacijo javnega zdravstva">
+<meta property="og:description" content="Zdravnik ni podjetnik! Zdravstvo ni posel! Oddaj podpis za referendum.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sl_SI">
+<meta property="og:url" content="https://zdravstvo.glas-ljudstva.si/">
+<meta property="og:image" content="https://zdravstvo.glas-ljudstva.si/assets/slike/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ustavimo privatizacijo javnega zdravstva. Zahtevamo referendum.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ED1C24">
+<link rel="icon" type="image/svg+xml" href="assets/logo/glas-ljudstva.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    Kmalu.
+
+<a class="skip" href="#vsebina">Preskoči na vsebino</a>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="gl-logo" href="https://glas-ljudstva.si/" aria-label="Glas ljudstva">
+      <img src="assets/logo/glas-ljudstva.svg" alt="" width="21" height="32">
+      <span class="gl-type"><em>GLAS</em>LJUDSTVA</span>
+    </a>
+    <nav class="top__nav" aria-label="Glavna navigacija">
+      <a href="#zakaj">Razlogi proti</a>
+      <a href="#podpis">Kako podpišem</a>
+      <a href="#zbirna-mesta">Zbirna mesta</a>
+    </nav>
+    <a class="btn btn--red btn--small" href="#podpis">Oddaj podpis</a>
+  </div>
+</header>
+
+<main id="vsebina">
+
+  <!-- NASLOVNICA -->
+  <section class="hero" aria-labelledby="naslov">
+    <h1 id="naslov" class="sr-only">Ustavimo privatizacijo javnega zdravstva</h1>
+
+    <div class="band band--red">
+      <div class="wrap hero__grid">
+        <div class="poster" data-fit aria-hidden="true">
+          <span class="fit fit--shadow">Ustavimo</span>
+          <span class="fit fit--shadow">privatizacijo</span>
+          <span class="fit fit--shadow">javnega zdravstva</span>
+        </div>
+        <div class="hero__art">
+          <img class="hero__sil" src="assets/slike/silhueta.png" width="516" height="1200" alt="Silhueta človeka: ena polovica je zdravnik v beli halji s stetoskopom, druga podjetnik v obleki s kovčkom.">
+          <div class="stickers" aria-hidden="true">
+            <span class="sticker"><span>Zdravnik,</span><span>ne podjetnik</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <a class="band band--white slogan demand" href="#podpis">
+      <div class="wrap" data-fit>
+        <span class="fit">Zahtevamo <span class="red">referendum</span></span>
+      </div>
+    </a>
+
+    <div class="band band--black">
+      <div class="wrap">
+        <div class="countdown">
+          <p class="countdown__time" id="odstevalnik">Rok: <span data-rok="kratki">17. 12.</span> do <span data-ura>16</span>. ure</p>
+          <p class="countdown__need" id="odstevalnik-cilj">Potrebujemo <span data-cilj>2.500</span> neoverjenih podpisov.</p>
+        </div>
+        <div class="hero__cta">
+          <div class="hero__text">
+            <p class="lead">Državni zbor je sprejel zakon, po katerem bodo javne bolnišnice lastne zdravnike najemale kot podjetnike. Zdravstveni delavci, zaposleni v javni mreži, lahko po novem vsa dežurstva ter delo ponoči, ob koncih tedna in praznikih opravljajo kot <strong>samostojni podjetniki (s.&nbsp;p.)</strong>. Tudi v bolnišnici, v kateri so že redno zaposleni!</p>
+            <p class="lead">S to potezo nameravajo dokončno porušiti vsako mejo med zdravstvom za ljudi in podjetništvom za dobičke. Če tega zakona ne ustavimo, javnega zdravstvenega sistema, kot ga poznamo, ne bo več!</p>
+          </div>
+          <a class="btn btn--red btn--big btn--onblack" href="#podpis">Oddaj podpis za referendum</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARGUMENTI -->
+  <section class="sec sec--grey" id="zakaj" aria-labelledby="zakaj-h">
+    <div class="wrap">
+      <h2 id="zakaj-h" class="h2">Šest razlogov proti</h2>
+      <ul class="args">
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V9h32v33"/><path d="M3 42h42"/><path d="M24 15v12"/><path d="M18 21h12"/><path d="M19 42V33h10v9"/></svg>
+          </div>
+          <h3>Javno zdravstvo ni podjetje</h3>
+          <p>Javni zavodi po zakonu delujejo nepridobitno. Ureditev, ki zaposlene spodbuja, da storitve v lastni bolnišnici zaračunavajo kot podjetniki, to načelo uničuje in tlakuje pot dokončni privatizaciji.</p>
+        </li>
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="15" r="7"/><path d="M4 42v-5c0-6 6-10 13-10s13 4 13 10v5"/><path d="M38 9v14"/><path d="M31 16h14"/><path d="m31 27 14-22"/></svg>
+          </div>
+          <h3>Nobenega novega zdravnika</h3>
+          <p>Zakon ne ustvarja novih zdravnikov ali novih storitev. Isto delo istih ljudi le plača po drugi poti. Pošteno plačilo za dodatno delo je že sedaj zagotovljeno, namen zakona pa je zgolj spodbujanje dobičkarstva v javnem sistemu.</p>
+        </li>
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7v35"/><path d="M14 42h20"/><path d="m7 16 34-8"/><path d="M7 16 2 29h10z"/><path d="m41 8-5 13h10z"/></svg>
+          </div>
+          <h3>Isto delo, neenako plačilo</h3>
+          <p>Kdor dežura kot s.&nbsp;p., za isto delo odnese občutno več kot sodelavec na plači. Razlike nastanejo med sodelavci v isti ustanovi. V praksi je to zanimivo predvsem za zdravnike, medicinske sestre, ki delajo v turnusih, pa od tega večinoma nimajo nič.</p>
+        </li>
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="18" cy="12" rx="12" ry="5"/><path d="M6 12v9c0 2.800 5.400 5 12 5s12-2.200 12-5v-9"/><path d="M6 21v9c0 2.800 5.400 5 12 5s12-2.200 12-5v-9"/><path d="M39 12v24"/><path d="m32 29 7 7 7-7"/></svg>
+          </div>
+          <h3>Luknja v skupni blagajni</h3>
+          <p>Vlada zdravnike v s.&nbsp;p. vabi z davčno razbremenitvijo. Njim ostane več, v zdravstveno in pokojninsko blagajno ter proračun pa priteče veliko manj.</p>
+        </li>
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 5h20l8 8v30H10z"/><path d="M30 5v8h8"/><path d="M16 22h16"/><path d="M16 29h16"/><path d="M16 36h9"/></svg>
+          </div>
+          <h3>Prikrito delovno razmerje</h3>
+          <p>Zdravnik delo opravi osebno, v organizaciji bolnišnice, z njeno opremo in za njene bolnike. Gre za osnovne aktivnosti delovnega razmerja, kar pomeni, da zakon spodbuja kršenje delovne zakonodaje in »prikrita delovna razmerja«.</p>
+        </li>
+
+        <li class="arg">
+          <div class="arg__icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 23h38v19H5z"/><path d="M16 23V6h16v17"/><path d="m20 11 8 8"/><path d="m28 11-8 8"/></svg>
+          </div>
+          <h3>Mimo volje volivcev</h3>
+          <p>Pogodbe javnih zavodov s&nbsp;s.&nbsp;p. smo 6. decembra zavrnili na referendumu. Državni zbor eno leto ne sme sprejeti zakona, ki je vsebinsko v nasprotju z odločitvijo volivcev.</p>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- PASICA: VEČINA ZDRAVNIKOV -->
+  <div class="band band--black slogan" aria-hidden="true">
+    <div class="wrap" data-fit>
+      <span class="fit">Večina zdravnikov</span>
+      <span class="fit">bo postala <span class="red">S.&nbsp;P.<span class="lc">-jev</span></span></span>
+    </div>
+  </div>
+
+  <!-- DAVČNI ODPUSTEK -->
+  <section class="sec sec--grey" id="denar" aria-labelledby="denar-h">
+    <div class="wrap">
+      <h2 id="denar-h" class="h2">Davčni odpustek</h2>
+      <p class="intro">Vlada sama pove, da želi zdravstvene delavce pritegniti z davčno razbremenitvijo. Bolnišnico isto dežurstvo stane enako. Spremeni se le, koliko od tega pride v skupne blagajne.</p>
+
+      <figure class="money">
+        <figcaption class="money__title">Kam gre 11.710 €, ki jih bolnišnica plača za dodatno delo</figcaption>
+        <p class="money__legend"><span><i class="sw sw--worker"></i>ostane delavcu</span><span><i class="sw sw--public"></i>gre v javne blagajne</span></p>
+
+        <div class="bar-row">
+          <h3 class="bar-row__name">Kot plača</h3>
+          <div class="bar" role="img" aria-label="Kot plača: približno 4.700 evrov ostane delavcu, približno 7.000 evrov gre v javne blagajne.">
+            <span class="seg seg--worker" style="flex:4700" title="Ostane delavcu: približno 4.700 €"></span>
+            <span class="seg seg--public" style="flex:7010" title="Gre v javne blagajne: približno 7.000 €"></span>
+          </div>
+          <p class="bar-row__vals"><span><b>≈ 4.700 €</b>delavcu</span><span><b>≈ 7.000 €</b>v javne blagajne</span></p>
+        </div>
+
+        <div class="bar-row">
+          <h3 class="bar-row__name">Kot s.&nbsp;p.</h3>
+          <div class="bar" role="img" aria-label="Kot s.&nbsp;p.: približno 9.900 evrov ostane delavcu, približno 1.800 evrov gre v javne blagajne.">
+            <span class="seg seg--worker" style="flex:9900" title="Ostane delavcu: približno 9.900 €"></span>
+            <span class="seg seg--public" style="flex:1810" title="Gre v javne blagajne: približno 1.800 €"></span>
+          </div>
+          <p class="bar-row__vals"><span><b>≈ 9.900 €</b>delavcu</span><span><b>≈ 1.800 €</b>v javne blagajne</span></p>
+        </div>
+
+        <div class="money__results">
+          <p class="money__diff"><b>≈ 5.200 € manj</b> za zdravstveno in pokojninsko blagajno ter proračun. Pri enem samem delavcu.</p>
+          <p class="money__diff money__diff--red"><b>≈ 70 mio € manj</b> davkov in prispevkov na leto, če bi se vse delo v neprekinjenem varstvu preneslo na s.&nbsp;p. To je grob scenarij, ne napoved.</p>
+        </div>
+
+        <details class="money__data">
+          <summary>Podatki in predpostavke</summary>
+          <table>
+            <thead><tr><th scope="col">Oblika dela</th><th scope="col">Strošek bolnišnice</th><th scope="col">Ostane delavcu</th><th scope="col">V javne blagajne</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Plača</th><td>11.710 €</td><td>≈ 4.700 €</td><td>≈ 7.000 €</td></tr>
+              <tr><th scope="row">Normirani s.&nbsp;p.</th><td>11.710 €</td><td>≈ 9.900 €</td><td>≈ 1.800 €</td></tr>
+            </tbody>
+          </table>
+          <p>Modelni primer: 10.000 € bruto dodatne plače delavca v četrtem dohodninskem razredu (obdavčitev po 39 %), kar bolnišnico s prispevki delodajalca stane približno 11.710 €. Pri s.&nbsp;p. je račun za 11.710 € edini letni prihodek popoldanskega normiranega s.&nbsp;p., ki izpolnjuje pogoje za normirane odhodke. Zneski so približni.</p>
+          <p>Scenarij 70 mio €: popoln prenos ocenjenega obsega dela v neprekinjenem zdravstvenem varstvu (približno 147 mio € bruto na leto v vseh javnih zdravstvenih zavodih) na normirane s.&nbsp;p. Temelji na primeru višjega letnega dodatnega zaslužka kot zgornji izračun, zato ga ni mogoče dobiti z množenjem primera pri 10.000 €.</p>
+        </details>
+      </figure>
+
+      <p class="intro">Koliko dela se bo res preneslo na s.&nbsp;p. in koliko bodo izgubile skupne blagajne? Vlada tega ni povedala. ZZZS je zato zahteval oceno finančnih posledic.</p>
+      <p class="src">Vir: Združenje zdravstvenih zavodov Slovenije (izplačila nadur 2025) in modelni izračun iz pravnega mnenja o predlogu zakona.</p>
+    </div>
+  </section>
+
+  <!-- NAČRT PRIVATIZACIJE -->
+  <section class="sec sec--black" id="nacrt" aria-labelledby="nacrt-h">
+    <div class="wrap">
+      <h2 id="nacrt-h" class="h2 plan__h">Načrt privatizacije <span class="red">javnega zdravstva</span></h2>
+      <ol class="plan">
+
+        <li class="plan__step">
+          <span class="plan__n" aria-hidden="true">1</span>
+          <h3>Možnost s.&nbsp;p. »davčne optimizacije«</h3>
+          <div class="plan__vis">
+            <p class="plan__fig"><b>≈ 5.200 €</b> na leto</p>
+          </div>
+        </li>
+
+        <li class="plan__step">
+          <span class="plan__n" aria-hidden="true">2</span>
+          <h3>Večina zdravnikov odpre s.&nbsp;p.</h3>
+          <div class="plan__vis">
+            <p class="plan__fig"><b>do 5.000</b> s.&nbsp;p. zdravnikov v naslednjem letu</p>
+          </div>
+        </li>
+
+        <li class="plan__step">
+          <span class="plan__n" aria-hidden="true">3</span>
+          <h3>Javni zavodi morajo tekmovati med sabo za s.&nbsp;p. zdravnike</h3>
+          <div class="plan__vis">
+            <svg class="plan__pull" viewBox="0 0 220 64" aria-hidden="true">
+              <path class="line" d="M4 60V16h44v44M26 25v16M18 33h16M0 60h52"/>
+              <path class="line" d="M172 60V16h44v44M194 25v16M186 33h16M168 60h52"/>
+              <circle class="doc" cx="110" cy="18" r="9"/><path class="doc" d="M96 60V42c0-8 6-12 14-12s14 4 14 12v18z"/>
+              <path class="arrow" d="M90 38H62M72 28 61 38l11 10M130 38h28M148 28l11 10-11 10"/>
+            </svg>
+          </div>
+        </li>
+
+        <li class="plan__step">
+          <span class="plan__n" aria-hidden="true">4</span>
+          <h3>Koncesionarji in zasebniki lahko ponudijo več denarja istim s.&nbsp;p. zdravnikom</h3>
+          <div class="plan__vis">
+            <div class="plan__offer" aria-hidden="true">
+              <span class="plan__offer-name">Javni zavod</span>
+              <span class="plan__offer-bar plan__offer-bar--public">€</span>
+              <span class="plan__offer-name">Zasebnik</span>
+              <span class="plan__offer-bar plan__offer-bar--private">€ € €</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="plan__step plan__step--end">
+          <span class="plan__n" aria-hidden="true">5</span>
+          <h3>Dokončni kadrovski kolaps javnih zavodov</h3>
+          <div class="plan__vis">
+            <svg class="plan__crack" viewBox="0 0 120 96" aria-hidden="true">
+              <path d="M52 90H14V22l42-4-9 20 14 14-12 17 9 10z"/>
+              <path d="M68 92h38l6-66-43-8-8 19 14 15-12 17 10 11z"/>
+              <path d="M27 38h12M33 32v12M84 40l12 2M91 35l-2 12M4 93h50M66 94h50"/>
+            </svg>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- PASICA: POTREBUJEMO PODPISE -->
+  <a class="band band--red slogan" href="#podpis">
+    <div class="wrap" data-fit>
+      <span class="fit fit--shadow">Potrebujemo <span data-cilj>2.500</span> podpisov</span>
+    </div>
+  </a>
+
+  <!-- PODPIS -->
+  <section class="sec sec--black" id="podpis" aria-labelledby="podpis-h">
+    <div class="wrap">
+      <p class="kicker kicker--red">Zdravstvo ni posel!</p>
+      <h2 id="podpis-h" class="h2 h2--xl">Oddaj podpis <span class="red">za referendum</span></h2>
+      <p class="intro intro--light">Do <strong><span data-rok="dolgi">četrtka, 17. decembra</span>, do <span data-ura>16</span>. ure</strong> moramo v Državni zbor vložiti <strong><span data-cilj>2.500</span> podpisov</strong>. Overitev na upravni enoti v tej fazi ni potrebna.</p>
+
+      <div class="progress" id="stevec" hidden>
+        <div class="progress__bar"><span id="stevec-crta"></span></div>
+        <p class="progress__txt"><b id="stevec-zbranih"></b> od <span data-cilj>2.500</span> podpisov</p>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step__n" aria-hidden="true">1</span>
+          <h3>Natisni podpisno listo</h3>
+          <p>Natisni jo doma ali jo prevzemi na zbirnem mestu. Na eni listi je prostor za 10 podpisov.</p>
+          <a class="btn btn--red" id="obrazec-gumb" href="#" aria-disabled="true">Podpisna lista bo objavljena kmalu</a>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">2</span>
+          <h3>Izpolni in podpiši</h3>
+          <p>Z VELIKIMI TISKANIMI ČRKAMI vpiši ime in priimek ter EMŠO. Lastnoročno se podpiši in dopiši datum.</p>
+        </li>
+        <li class="step">
+          <span class="step__n" aria-hidden="true">3</span>
+          <h3>Oddaj čim prej</h3>
+          <p>Podpisano listo prinesi na <a href="#zbirna-mesta">najbližje zbirno mesto</a> ali jo tja pošlji po pošti. Oddaš jo lahko tudi, če ni polna.</p>
+          <p id="posta" hidden>Lahko jo pošlješ tudi po pošti na naslov: <strong id="posta-naslov"></strong></p>
+        </li>
+      </ol>
+
+      <p class="nudge"><b>Na listi je prostor za 10 podpisov.</b> Povabi družino, sosede in sodelavce.</p>
+
+      <ul class="notes">
+        <li><strong>Kdo lahko podpiše?</strong> Vsak, ki ima volilno pravico v Sloveniji.</li>
+        <li><strong>Kako vpišem podatke?</strong> Tako, kot so zapisani v osebnem dokumentu. Drugače podpis ne velja.</li>
+        <li><strong>Kolikokrat?</strong> Vsak lahko podpiše samo enkrat.</li>
+        <li><strong>Kaj sledi?</strong> To je prvi korak. Ko vložimo pobudo, sledi zbiranje 40.000 overjenih podpisov.</li>
+      </ul>
+
+      <blockquote class="vprasanje">
+        <p class="vprasanje__label">Referendumsko vprašanje</p>
+        <p>»Ali ste za to, da se uveljavi Zakon o spremembah in dopolnitvah Zakona o dodatnih interventnih ukrepih na področju zdravstva (ZDIUPZ-B), ki ga je sprejel državni zbor na seji dne 10. 12. 2026?«</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ZBIRNA MESTA -->
+  <section class="sec" id="zbirna-mesta" aria-labelledby="zm-h">
+    <div class="wrap">
+      <h2 id="zm-h" class="h2">Zbirna mesta</h2>
+      <p class="intro">Podpisi se zbirajo na več lokacijah. Podpišeš lahko direktno ali tja prineseš podpise, zbrane na <a href="assets/obrazec/podpisna-lista-zdiupz-b.pdf" data-obrazec target="_blank" rel="noopener">podpisnem listu</a>. Lahko jih tudi pošlješ po pošti.</p>
+
+      <p class="demo-flag" id="demo-opozorilo" hidden>PRIMER: spodnja zbirna mesta so izmišljena in služijo samo predogledu.</p>
+
+      <div class="zm">
+        <div class="zm__map">
+          <div id="zemljevid" role="application" aria-label="Zemljevid zbirnih mest"></div>
+          <p class="zm__empty" id="zm-prazno" hidden>Seznam zbirnih mest objavimo kmalu.</p>
+        </div>
+
+        <div class="zm__list" id="zm-seznam" hidden>
+          <label class="search">
+            <span class="sr-only">Poišči kraj</span>
+            <input type="search" id="zm-iskanje" placeholder="Poišči kraj ali naslov" autocomplete="off">
+          </label>
+          <div class="table-wrap">
+            <table class="table">
+              <thead>
+                <tr><th scope="col">Kraj</th><th scope="col">Lokacija</th><th scope="col">Naslov</th><th scope="col" id="zm-kdaj-glava">Kdaj</th><th scope="col"><span class="sr-only">Zemljevid</span></th></tr>
+              </thead>
+              <tbody id="zm-vrstice"></tbody>
+            </table>
+          </div>
+          <p class="zm__none" id="zm-ni-zadetkov" hidden>Ni zadetkov.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MINISTER -->
+  <section class="band--red minister" aria-labelledby="minister-h">
+    <div class="minister__text">
+      <h2 id="minister-h" class="minister__h">Ustavimo ministra za privatizacijo javnega zdravstva!</h2>
+      <a class="btn btn--white btn--big" href="#podpis">Oddaj podpis za referendum</a>
+    </div>
+    <img class="minister__img" src="assets/slike/minister.webp" width="1500" height="844" loading="lazy" alt="Minister za zdravje Tadej Ostrc, za njim Marko Bitenc">
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__org">
+      <p class="foot__label">Pobudo organizira</p>
+      <a class="gl-logo gl-logo--big" href="https://glas-ljudstva.si/" aria-label="Glas ljudstva">
+        <img src="assets/logo/glas-ljudstva.svg" alt="" width="34" height="52">
+        <span class="gl-type"><em>GLAS</em>LJUDSTVA</span>
+      </a>
+      <p class="foot__contact"><a id="kontakt" href="mailto:info@glas-ljudstva.si">info@glas-ljudstva.si</a> · <a href="https://glas-ljudstva.si/">glas-ljudstva.si</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="podatki.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
