@@ -65,6 +65,14 @@ window.KAMPANJA = {
       kdaj: "pon–pet 10.00–18.00",
       lat: 46.55752,
       lng: 15.65405
+    },
+    {
+      kraj: "Koper",
+      lokacija: "Slovenska filantropija",
+      naslov: "Gortanov trg 15, 6000 Koper",
+      kdaj: "pon, sre–pet 7.00–15.00, tor 10.00–18.00",
+      lat: 45.54596,
+      lng: 13.72803
     }
   ]
 };
