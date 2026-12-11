@@ -1,7 +1,6 @@
 .git
 .github
 .gitignore
-.nojekyll
 .claude
 .env
 .env.*
