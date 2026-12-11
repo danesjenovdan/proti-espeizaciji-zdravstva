@@ -75,10 +75,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .band--black { background: var(--black); color: var(--white); }
 .band--white { background: var(--white); color: var(--black); }
 
-/* Pasica pod naslovnico: na telefonu v dveh vrsticah, da so črke večje */
-.demand .fit { text-align: center; }
-@media (max-width: 699px) { .demand .fit .red { display: block; } }
-
 .fit {
   display: block; width: max-content; max-width: none;
   font-family: var(--display); font-weight: 400; text-transform: uppercase; white-space: nowrap;
@@ -114,20 +110,11 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .sticker { font-size: clamp(1.6rem, 2.7vw, 2.4rem); }
 }
 
-.hero__cta { display: grid; gap: 6px; }
-.hero__cta .lead { max-width: 30em; }
-@media (min-width: 900px) {
-  .hero__cta { grid-template-columns: minmax(0, 1fr) auto; gap: clamp(40px, 6vw, 84px); align-items: center; }
-  .hero__text .lead:last-child { margin-bottom: 0; }
-}
+/* Uvodno besedilo pod odštevalnikom, na sredini */
+.hero__cta { text-align: center; }
+.hero__cta .lead { max-width: 34em; margin-inline: auto; }
+.hero__text .lead:last-child { margin-bottom: 0; }
 .lead { font-size: clamp(1.1rem, 2.4vw, 1.35rem); line-height: 1.4; margin-bottom: .9em; }
-.hero__cta .btn { justify-self: start; }
-/* Na manjših zaslonih sta uvodno besedilo in gumb na sredini */
-@media (max-width: 899px) {
-  .hero__cta { justify-items: center; text-align: center; }
-  .hero__cta .lead { margin-inline: auto; }
-  .hero__cta .btn { justify-self: center; }
-}
 
 /* Odštevalnik do roka */
 .countdown { text-align: center; border-bottom: 3px solid #3A3636; padding-bottom: clamp(18px, 3vw, 30px); margin-bottom: clamp(18px, 3vw, 30px); }
